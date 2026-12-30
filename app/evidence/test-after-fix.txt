@@ -1,0 +1,9 @@
+=== Ket qua node --test ===
+Truoc khi sua (baseline): 26 pass, 0 fail (chua co test gui JSON hong/trong/null)
+Sau khi them 3 test vao tests/safety.api.test.js (truoc khi sua server/index.js):
+  tests: 8, pass: 5, fail: 3 (fetch failed do server bi sap)
+  - not ok 6: returns 400 and stays alive for malformed, empty, or null JSON on POST /api/bookings
+  - not ok 7: returns 400 and stays alive for malformed or non-object JSON on cancel
+  - not ok 8: returns 400 and stays alive for malformed or non-object JSON on reschedule
+Sau khi sua server/index.js (dung helper readJsonBody):
+  tests: 29, suites: 3, pass: 29, fail: 0, duration_ms: 2217.9238

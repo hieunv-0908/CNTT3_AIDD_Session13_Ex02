@@ -1,0 +1,12 @@
+=== Ket qua truoc khi sua (baseline server) ===
+{"stt":1,"route":"Đặt lịch (POST /api/bookings)","input":"{bad","response":"Không trả lời (ECONNRESET)","alive":false,"exitCode":1,"errorLine":"SyntaxError: Expected property name or '}' in JSON at position 1 (line 1 column 2)"}
+{"stt":2,"route":"Đặt lịch (POST /api/bookings)","input":"(trống)","response":"Không trả lời (ECONNRESET)","alive":false,"exitCode":1,"errorLine":"SyntaxError: Unexpected end of JSON input"}
+{"stt":3,"route":"Đặt lịch (POST /api/bookings)","input":"null","response":"Không trả lời (ECONNRESET)","alive":false,"exitCode":1,"errorLine":"TypeError: Cannot destructure property 'roomId' of 'body' as it is null."}
+{"stt":4,"route":"Đặt lịch (POST /api/bookings)","input":"{} (thiếu trường)","response":"400 {\"error\":\"Thông tin chưa hợp lệ\"}","alive":true,"exitCode":null,"errorLine":""}
+{"stt":5,"route":"Đặt lịch (POST /api/bookings)","input":"[] (mảng)","response":"400 {\"error\":\"Thông tin chưa hợp lệ\"}","alive":true,"exitCode":null,"errorLine":""}
+{"stt":6,"route":"Hủy lịch (PATCH /api/bookings/1/cancel)","input":"{bad","response":"Không trả lời (ECONNRESET)","alive":false,"exitCode":1,"errorLine":"SyntaxError: Expected property name or '}' in JSON at position 1 (line 1 column 2)"}
+{"stt":7,"route":"Hủy lịch (PATCH /api/bookings/1/cancel)","input":"(trống)","response":"200 {\"ok\":true,\"id\":1,\"status\":\"cancelled\",\"cancelledIds\":[1]}","alive":true,"exitCode":null,"errorLine":""}
+{"stt":8,"route":"Hủy lịch (PATCH /api/bookings/1/cancel)","input":"null","response":"200 {\"ok\":true,\"id\":1,\"status\":\"cancelled\",\"cancelledIds\":[1]}","alive":true,"exitCode":null,"errorLine":""}
+{"stt":9,"route":"Hủy lịch (PATCH /api/bookings/1/cancel)","input":"{} (thiếu scope)","response":"200 {\"ok\":true,\"id\":1,\"status\":\"cancelled\",\"cancelledIds\":[1]}","alive":true,"exitCode":null,"errorLine":""}
+{"stt":10,"route":"Đổi giờ (PATCH /api/bookings/1/reschedule)","input":"{bad","response":"400 {\"error\":\"Dữ liệu không hợp lệ\"}","alive":true,"exitCode":null,"errorLine":""}
+{"stt":11,"route":"Đổi giờ (PATCH /api/bookings/1/reschedule)","input":"null","response":"400 {\"error\":\"Giờ kết thúc phải sau giờ bắt đầu\"}","alive":true,"exitCode":null,"errorLine":""}
